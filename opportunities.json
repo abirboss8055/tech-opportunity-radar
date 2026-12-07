@@ -1,7 +1,19 @@
 {
-  "lastUpdated": "2026-12-06T06:36:30.659Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-07T07:05:55.269Z",
+  "totalCount": 14,
   "items": [
+    {
+      "id": "remotive-1185979",
+      "title": "Freelance Writer",
+      "organization": "IAPWE",
+      "category": "Remote Role",
+      "location": "Worldwide",
+      "tags": [
+        "REST"
+      ],
+      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+      "date": "2026-12-04T16:53:08"
+    },
     {
       "id": "remotive-1749306",
       "title": "Freelance Copywriter",
@@ -196,34 +208,6 @@
       ],
       "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
       "date": "2026-11-07T01:10:55"
-    },
-    {
-      "id": "remotive-2091168",
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "organization": "VXI Global Solutions",
-      "category": "Remote Role",
-      "location": "USA",
-      "tags": [
-        "healthcare",
-        "insurance"
-      ],
-      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "date": "2026-11-06T08:51:01"
-    },
-    {
-      "id": "remotive-2091166",
-      "title": "Content Reviewer - United States",
-      "organization": "TELUS Digital",
-      "category": "Remote Role",
-      "location": "USA",
-      "tags": [
-        "android",
-        "ios",
-        "social media",
-        "AI/ML"
-      ],
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
-      "date": "2026-11-04T13:39:06"
     }
   ]
 }
