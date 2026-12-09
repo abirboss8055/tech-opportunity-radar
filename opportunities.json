@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T10:21:31.952Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-09T10:26:08.098Z",
+  "totalCount": 13,
   "items": [
     {
       "id": "remotive-2091045",
@@ -133,21 +133,6 @@
       "date": "2026-11-14T20:33:53"
     },
     {
-      "id": "remotive-2091173",
-      "title": "Content Creator - YouTube",
-      "organization": "Metics Media",
-      "category": "Remote Role",
-      "location": "USA, Canada",
-      "tags": [
-        "ecommerce",
-        "shopify",
-        "video",
-        "AI/ML"
-      ],
-      "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-      "date": "2026-11-13T17:29:57"
-    },
-    {
       "id": "remotive-1680495",
       "title": "Remote Office Assistant",
       "organization": "Coalition Technologies ",
@@ -206,21 +191,6 @@
       ],
       "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
       "date": "2026-11-10T14:25:05"
-    },
-    {
-      "id": "remotive-2086540",
-      "title": "Inside Sales Contractor",
-      "organization": "Credit Wellness, LLC",
-      "category": "Remote Role",
-      "location": "Worldwide",
-      "tags": [
-        "CRM",
-        "google sheets",
-        "financial services",
-        "Inside Sales"
-      ],
-      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
-      "date": "2026-11-08T21:47:58"
     }
   ]
 }
