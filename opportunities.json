@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-11T14:16:03.105Z",
-  "totalCount": 13,
+  "lastUpdated": "2026-12-12T14:08:46.062Z",
+  "totalCount": 12,
   "items": [
+    {
+      "id": "remotive-2091171",
+      "title": "Customer Service Representative",
+      "organization": "ShyftOff",
+      "category": "Remote Role",
+      "location": "USA",
+      "tags": [
+        "video",
+        "healthcare",
+        "retail",
+        "onboarding"
+      ],
+      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+      "date": "2026-12-11T00:45:48"
+    },
     {
       "id": "remotive-2086540",
       "title": "Inside Sales Contractor",
@@ -148,21 +163,6 @@
       "date": "2026-11-14T20:33:53"
     },
     {
-      "id": "remotive-1680495",
-      "title": "Remote Office Assistant",
-      "organization": "Coalition Technologies ",
-      "category": "Remote Role",
-      "location": "Worldwide",
-      "tags": [
-        "CSS",
-        "excel",
-        "frontend",
-        "git"
-      ],
-      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-      "date": "2026-11-11T20:17:48"
-    },
-    {
       "id": "remotive-2091137",
       "title": "Senior Data Engineer",
       "organization": "Lemon.io",
@@ -176,21 +176,6 @@
       ],
       "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
       "date": "2026-11-11T18:39:59"
-    },
-    {
-      "id": "remotive-2091136",
-      "title": "Senior React Full-stack Developer",
-      "organization": "Lemon.io",
-      "category": "Remote Role",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "tags": [
-        ".Net",
-        "android",
-        "AWS",
-        "azure"
-      ],
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
-      "date": "2026-11-10T14:25:05"
     }
   ]
 }
