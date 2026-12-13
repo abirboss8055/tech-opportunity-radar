@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-12T14:08:46.062Z",
+  "lastUpdated": "2026-12-13T12:26:54.879Z",
   "totalCount": 12,
   "items": [
+    {
+      "id": "remotive-1680495",
+      "title": "Remote Office Assistant",
+      "organization": "Coalition Technologies ",
+      "category": "Remote Role",
+      "location": "Worldwide",
+      "tags": [
+        "CSS",
+        "excel",
+        "frontend",
+        "git"
+      ],
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "date": "2026-12-11T20:18:13"
+    },
     {
       "id": "remotive-2091171",
       "title": "Customer Service Representative",
@@ -161,21 +176,6 @@
       ],
       "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
       "date": "2026-11-14T20:33:53"
-    },
-    {
-      "id": "remotive-2091137",
-      "title": "Senior Data Engineer",
-      "organization": "Lemon.io",
-      "category": "Remote Role",
-      "location": "LATAM, Europe, USA, Canada, APAC",
-      "tags": [
-        ".Net",
-        "android",
-        "apache",
-        "AWS"
-      ],
-      "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-      "date": "2026-11-11T18:39:59"
     }
   ]
 }
