@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-15T18:58:26.639Z",
-  "totalCount": 11,
+  "lastUpdated": "2026-12-16T11:24:11.659Z",
+  "totalCount": 12,
   "items": [
+    {
+      "id": "remotive-2069746",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "organization": "Mitre Media",
+      "category": "Remote Role",
+      "location": "USA, Canada, USA timezones",
+      "tags": [
+        "api",
+        "CSS",
+        "docker",
+        "elasticsearch"
+      ],
+      "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "date": "2026-12-14T20:34:41"
+    },
     {
       "id": "remotive-1680495",
       "title": "Remote Office Assistant",
