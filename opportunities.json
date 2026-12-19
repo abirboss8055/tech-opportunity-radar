@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-18T04:36:56.950Z",
-  "totalCount": 12,
+  "lastUpdated": "2026-12-19T04:29:34.678Z",
+  "totalCount": 13,
   "items": [
+    {
+      "id": "remotive-2091220",
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "organization": "YNAB",
+      "category": "Remote Role",
+      "location": "USA",
+      "tags": [
+        "accounting",
+        "go",
+        "sql",
+        "teaching"
+      ],
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "date": "2026-12-17T08:53:56"
+    },
     {
       "id": "remotive-2069746",
       "title": "Tech Lead Full-Stack Rails Engineer",
