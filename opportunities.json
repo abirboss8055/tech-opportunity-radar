@@ -1,7 +1,22 @@
 {
-  "lastUpdated": "2026-12-20T04:13:55.739Z",
-  "totalCount": 13,
+  "lastUpdated": "2026-12-21T04:43:50.922Z",
+  "totalCount": 14,
   "items": [
+    {
+      "id": "remotive-2091138",
+      "title": "Senior React Full-stack Developer",
+      "organization": "Lemon.io",
+      "category": "Remote Role",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "tags": [
+        ".Net",
+        "android",
+        "AWS",
+        "C++"
+      ],
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "date": "2026-12-18T17:17:18"
+    },
     {
       "id": "remotive-2091220",
       "title": "Relentlessly Curious Payments Operations Specialist",
