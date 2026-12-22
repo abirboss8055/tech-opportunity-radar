@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21T04:43:50.922Z",
-  "totalCount": 14,
+  "lastUpdated": "2026-12-22T05:59:05.393Z",
+  "totalCount": 13,
   "items": [
     {
       "id": "remotive-2091138",
@@ -191,21 +191,6 @@
       ],
       "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
       "date": "2026-11-24T10:31:32"
-    },
-    {
-      "id": "remotive-2091177",
-      "title": "Content Reviewer - United States",
-      "organization": "TELUS Digital",
-      "category": "Remote Role",
-      "location": "USA",
-      "tags": [
-        "android",
-        "ios",
-        "social media",
-        "teaching"
-      ],
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-      "date": "2026-11-19T14:58:42"
     }
   ]
 }
