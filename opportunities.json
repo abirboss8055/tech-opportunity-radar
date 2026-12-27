@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T05:09:09.943Z",
-  "totalCount": 12,
+  "lastUpdated": "2026-12-27T04:55:55.857Z",
+  "totalCount": 11,
   "items": [
     {
       "id": "remotive-2091138",
@@ -161,21 +161,6 @@
       ],
       "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
       "date": "2026-11-29T18:56:57"
-    },
-    {
-      "id": "remotive-2091179",
-      "title": "WordPress Theme & Plugin Developer",
-      "organization": "Steward Web Development",
-      "category": "Remote Role",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "tags": [
-        "fullstack",
-        "wordpress",
-        "OOP",
-        "themes"
-      ],
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "date": "2026-11-24T10:31:32"
     }
   ]
 }
