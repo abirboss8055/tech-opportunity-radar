@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T05:37:40.599Z",
-  "totalCount": 10,
+  "lastUpdated": "2027-01-01T05:56:22.927Z",
+  "totalCount": 9,
   "items": [
     {
       "id": "remotive-2091220",
@@ -131,21 +131,6 @@
       ],
       "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "date": "2026-12-02T20:02:27"
-    },
-    {
-      "id": "remotive-2091165",
-      "title": "Full-Stack Developer",
-      "organization": "Fluence International, Inc.",
-      "category": "Remote Role",
-      "location": "Worldwide",
-      "tags": [
-        "admin",
-        "api",
-        "AWS",
-        "backend"
-      ],
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "date": "2026-11-29T18:56:57"
     }
   ]
 }
